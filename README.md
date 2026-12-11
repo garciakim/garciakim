@@ -1,6 +1,7 @@
 - 👋 Hi, I’m Kim
 - 👀 Currently working on some old projects that I've done before. Storing them in USB for 10yrs+ isn't a smart move...
-- 🌱 Re-learning HTML5, CSS3, and JS—so much has changed and I'm finally loving CSS3! Also embracing HITL and AI-assisted coding to make JS effects and scripts way easier.
+- 🌱 Re-learning HTML5, CSS3, and JS—so much has changed and I'm finally loving CSS3!
+- 🤖 Also embracing HITL and AI-assisted coding to make JS effects and scripts way easier.
 - 📫 You guys can reach me on the info that I put on the left side.
 - ⚡ My R&R involves console gaming or Gunpla building on weekends. 
 - ℹ️ Customized Avatar. Template came from <a href="https://picrew.me/search?q%3At=russa&s%3At=3&s=1" target="_blank">@Russa444</a>
